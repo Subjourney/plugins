@@ -1,0 +1,11 @@
+{
+  "name": "subjourney",
+  "owner": { "name": "Subjourney" },
+  "plugins": [
+    {
+      "name": "subjourney",
+      "source": "./subjourney",
+      "description": "Send personas into the app you're building, in real browsers, and read back what they ran into."
+    }
+  ]
+}

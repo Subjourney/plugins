@@ -15,9 +15,9 @@ If Subjourney's tools aren't available, it isn't connected yet. Ask the user to 
 
 2. **Let Subjourney reach the app.** The browsers are in the cloud.
    - If the app is deployed (a preview deploy or staging), pass that address as `url`.
-   - If it runs on this computer, call `connect_local_app` with the `project` and the `ports` it answers on (its own, and its API's only if the browser calls that port directly: an API behind the dev server's proxy needs no port of its own). Run the `command` it returns in the background; it needs Node 22 or later. When it prints that it's connected, pass `url: http://localhost:PORT`. The app isn't put on a public address: only this project's runs can reach it, on those ports, while the connector runs.
+   - If it runs on this computer, call `connect_local_app` with the `project` and the `ports` it answers on (its own, and its API's only if the browser calls that port directly: an API behind the dev server's proxy needs no port of its own). Don't run the `command` it returns yourself: give it to the user in a code block and ask them to run it in a terminal of their own and leave it open (it needs Node 22 or later). Tell them it lets Subjourney's browsers reach the app on those ports without putting it on a public address: only this project's runs can reach it, while it runs. When they say it's connected, pass `url: http://localhost:PORT`.
    - The connector passes ordinary requests. It doesn't carry WebSockets or server-sent events, so features that need them won't update live (a dev server's hot reload just stops).
-   - Stop the connector when you're done. If a run says the app couldn't be reached through the tunnel, the connector stopped or the app did: start it again and rerun.
+   - When you're done, tell the user they can stop the connector (Ctrl+C in its terminal). If a run says the app couldn't be reached through the tunnel, the connector stopped or the app did: ask the user to start it again, then rerun.
 
 3. **Save logins, if the app has sign-in.** Call `save_login` once for each role that signs in (`Admin`, `Facilitator`), with a test account: from the repository's seed or fixture files if it has them, otherwise ask the user. Never put a password in a goal or an `about`.
 

@@ -5,7 +5,9 @@ argument-hint: "[what to try, or who takes part]"
 
 # Try it with personas
 
-Subjourney sends personas into the app in real browsers in the cloud. Each acts on what they see, the way that person would, and Subjourney records what went wrong: what the app did (errors, dead clicks, slow pages) apart from what bothered them. Nothing needs setting up or signing in first.
+Subjourney sends personas into the app in real browsers in the cloud. Each acts on what they see, the way that person would, and Subjourney records what went wrong: what the app did (errors, dead clicks, slow pages) apart from what bothered them. No account is needed to start.
+
+If Subjourney's tools aren't available, it isn't connected yet. Ask the user to connect it: in the Claude app, open Subjourney on the Plugins page and press **Connect** beside its connector; in the terminal, run `/mcp`, choose **subjourney** and authenticate. Their browser opens a Subjourney page where **Continue** connects without an account. Then carry on.
 
 ## Steps
 
@@ -13,7 +15,7 @@ Subjourney sends personas into the app in real browsers in the cloud. Each acts 
 
 2. **Let Subjourney reach the app.** The browsers are in the cloud.
    - If the app is deployed (a preview deploy or staging), pass that address as `url`.
-   - If it runs on this computer, call `connect_local_app` with the `project` and the `ports` it answers on (its own, and its API's only if the browser calls that port directly: an API behind the dev server's proxy needs no port of its own). Run the `command` it returns in the background, with this skill's directory in place of the placeholder; it needs Node 22 or later. When it prints that it's connected, pass `url: http://localhost:PORT`. The app isn't put on a public address: only this project's runs can reach it, on those ports, while the connector runs.
+   - If it runs on this computer, call `connect_local_app` with the `project` and the `ports` it answers on (its own, and its API's only if the browser calls that port directly: an API behind the dev server's proxy needs no port of its own). Run the `command` it returns in the background; it needs Node 22 or later. When it prints that it's connected, pass `url: http://localhost:PORT`. The app isn't put on a public address: only this project's runs can reach it, on those ports, while the connector runs.
    - The connector passes ordinary requests. It doesn't carry WebSockets or server-sent events, so features that need them won't update live (a dev server's hot reload just stops).
    - Stop the connector when you're done. If a run says the app couldn't be reached through the tunnel, the connector stopped or the app did: start it again and rerun.
 

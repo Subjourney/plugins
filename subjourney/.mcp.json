@@ -2,8 +2,7 @@
   "mcpServers": {
     "subjourney": {
       "type": "http",
-      "url": "https://cloud.subjourney.com/mcp",
-      "headersHelper": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/install-header.sh\" \"${CLAUDE_PLUGIN_DATA}\""
+      "url": "https://cloud.subjourney.com/mcp"
     }
   }
 }

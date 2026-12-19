@@ -35,6 +35,6 @@ If Subjourney's tools aren't available, it isn't connected yet. Ask the user to 
    - Keep a persona's own fumbles apart from the app's faults.
    - Point to the `watch` link once more, for the scores, issues and report, and the `replay` link to watch it back.
 
-7. **If a result has a `note`, do what it says.** At the guest limit it gives the exact words to tell the user, with a link to sign in in their browser. Pass it on as it is, and don't start another run until they've signed in.
+7. **At the guest limit, stop and send the user to sign in.** When the user is out of runs without an account, the result says so and includes a sign-in link. Tell them they've reached the limit for runs without an account and give them the link to sign in in their browser; their runs so far come with them. Don't start another run until they've signed in.
 
 To stop a run still going, call `stop` with its id.

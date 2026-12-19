@@ -22,4 +22,4 @@ argument-hint: "[run id]"
 
    Personas vary from run to run. One clean run is a good sign, not proof, so say how many runs you looked at.
 
-If a result has a `note`, do what it says: at the guest limit, pass its words and sign-in link to the user as they are.
+If the user is out of runs without an account, the result says so and includes a sign-in link. Tell them they've reached the limit for runs without an account, give them the link to sign in in their browser, and don't start another run until they've signed in.

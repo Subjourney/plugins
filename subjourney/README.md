@@ -27,7 +27,7 @@ Your first runs need no account. You connect once: in the Claude app, open Subjo
 - Privacy policy: https://www.subjourney.com/privacy
 - Terms: https://www.subjourney.com/terms
 - Docs: https://www.subjourney.com/docs/coding-agents
-- Support: hello@subjourney.com
+- Support: team@subjourney.com, or https://www.subjourney.com/contact
 
 ## License
 

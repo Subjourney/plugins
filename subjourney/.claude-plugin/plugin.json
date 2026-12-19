@@ -1,11 +1,15 @@
 {
   "name": "subjourney",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Send personas into the app you're building, in real browsers in the cloud, and read back where they got stuck and what the app did wrong. Connect once in your browser; the first runs need no account.",
   "author": {
     "name": "Subjourney"
   },
-  "homepage": "https://subjourney.com",
+  "homepage": "https://www.subjourney.com",
+  "repository": "https://github.com/Subjourney/plugins",
+  "documentationUrl": "https://www.subjourney.com/docs/coding-agents",
+  "supportUrl": "https://www.subjourney.com/contact",
+  "termsOfServiceUrl": "https://www.subjourney.com/terms",
   "privacyPolicyUrl": "https://www.subjourney.com/privacy",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",

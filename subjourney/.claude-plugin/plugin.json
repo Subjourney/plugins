@@ -1,6 +1,6 @@
 {
   "name": "subjourney",
-  "version": "0.3.3",
+  "version": "0.4.0",
   "description": "Send personas into the app you're building, in real browsers in the cloud, and read back where they got stuck and what the app did wrong. Connect once in your browser; the first runs need no account.",
   "author": {
     "name": "Subjourney"

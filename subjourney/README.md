@@ -13,14 +13,14 @@ Your first runs need no account. You connect once: in the Claude app, open Subjo
 ## What it includes
 
 - **Skills.** `try-it-with-personas` tells the agent when and how to run personas and read back what they found. `fix-what-personas-found` works through the issues they reported, then runs them again.
-- **An MCP server**, at `https://cloud.subjourney.com/mcp`, run by Subjourney. Its tools look up your projects, save test logins, start runs and sessions, read their results and issues, and connect an app on your computer.
+- **An MCP server**, at `https://cloud.subjourney.com/mcp`, run by Subjourney. Its tools look up your projects, save test logins, start runs and sessions, and read their results and issues.
 
 ## What it runs, sends and fetches
 
 - **Connecting.** The MCP server uses OAuth. Claude Code registers with Subjourney and opens a Subjourney page in your browser; pressing Continue gives Claude Code a token for a new, anonymous install. That's how Subjourney knows your runs belong together before you have an account. Your browser keeps a cookie on that page, so connecting again comes back to the same install. Nothing about you or your computer is sent.
-- **A connector, only for an app on localhost.** The personas' browsers are in the cloud, so they can't open `localhost` on their own. When you ask for an app that runs on your computer, the agent asks you to start Subjourney's connector (Node 22 or later, no dependencies of its own) in a terminal of your own, and gives you the command Subjourney's `connect_local_app` tool returns: `npx` fetches the connector package from `cloud.subjourney.com`, at an address named for its version. It opens a WebSocket to `cloud.subjourney.com` and passes requests from your project's runs to `localhost`, on the ports you allow, and nothing else. It sends your computer's time zone, so times in your app read as they do for you. Your app is never given a public address. It runs only until you stop it.
+- **An app on localhost.** The personas' browsers are in the cloud, so they can't open `localhost` on their own. When the agent runs them on an app on your computer, the run waits, and its watch page asks you to connect the app through the Subjourney desktop app. Nothing is connected unless you do, only the ports you allow are reachable, and your app is never given a public address.
 - **What goes to Subjourney.** Your app's address; what the personas see and do in it (pages, screenshots, video of their screens); the goals, briefs and personas the agent writes; and test logins you choose to save, which are stored encrypted and never shown again. Subjourney runs the personas' browsers with a cloud browser provider and their thinking with AI models, on its own accounts.
-- **What runs on your computer.** The plugin itself contains no code: only these skills, the MCP server's address and this README. The agent doesn't run any program for it: the connector above runs only if you start it, and only for an app on localhost.
+- **What runs on your computer.** Nothing. The plugin contains no code: only these skills, the MCP server's address and this README.
 
 ## Privacy and support
 
